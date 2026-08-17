@@ -2,30 +2,25 @@
 
 An interactive business intelligence dashboard built with **Microsoft Power BI** to analyze the performance of a chocolate retail business across sales, costs, profits, shipments, products, regions, and sales representatives.
 
-The project demonstrates how raw business data can be transformed into an interactive analytical dashboard that helps stakeholders monitor performance, identify trends, and compare business results across different dimensions.
+The project demonstrates how business data can be transformed into an interactive analytical dashboard that helps stakeholders monitor performance, identify trends, compare results, and support data-driven decisions.
 
 ---
 
 ## 📊 Project Overview
 
-The **Chocolate Store Analysis** project analyzes the performance of a fictional chocolate retail business.
+The **Chocolate Store Analysis** project analyzes the performance of a fictional chocolate retail business through a single-page Power BI dashboard.
 
-The dashboard provides a high-level overview of business performance while allowing users to explore sales, costs, profits, shipments, products, regions, and sales representatives.
+The dashboard combines high-level KPIs with interactive visualizations for exploring sales, costs, profits, shipments, products, regions, and sales representatives.
 
-The main objective is to transform business data into clear and actionable insights through interactive Power BI visualizations.
+The dashboard focuses on questions such as:
 
-The dashboard focuses on answering questions such as:
-
-- How much revenue has the business generated?
-- How much has the business spent on costs?
-- How much profit has been generated?
-- How many boxes have been sold?
-- How many shipments have been completed?
-- How is profit changing over time?
-- Which sales representatives perform best?
-- Which products generate the strongest sales?
-- How does performance differ across regions?
+- How much revenue, cost, and profit has the business generated?
 - How are sales changing month by month?
+- Which products perform best?
+- Which sales representatives perform best?
+- How does performance differ across regions?
+- How many boxes have been sold and shipments completed?
+- How is profitability changing over time?
 
 ---
 
@@ -36,11 +31,11 @@ The dashboard was designed to help business stakeholders:
 - Monitor overall sales performance.
 - Track costs and profitability.
 - Analyze monthly sales trends.
-- Evaluate sales representatives.
 - Compare product performance.
-- Analyze regional performance.
+- Evaluate sales representatives.
+- Compare regional performance.
 - Monitor shipment activity.
-- Identify strong and weak business areas.
+- Identify strong and weak areas of the business.
 - Support data-driven decision making.
 
 ---
@@ -51,7 +46,7 @@ The dashboard was designed to help business stakeholders:
 
 The project was developed using **Microsoft Power BI**.
 
-Key Power BI features used include:
+Key features and techniques used include:
 
 - Data transformation
 - Data modeling
@@ -63,21 +58,17 @@ Key Power BI features used include:
 - Slicers and filters
 - Drill-down analysis
 - Tooltips
-- Interactive navigation
+- Dynamic visual analysis
 
 ---
 
 ## 📈 Dashboard
 
-The Power BI report contains multiple analytical pages designed to provide different perspectives of the business.
+![Chocolate Store Analysis Dashboard](dashboard-screenshot.png)
 
----
+The dashboard provides a single-page executive overview of business performance while allowing users to explore different aspects of the business interactively.
 
-### 1. Sales & Profit Analysis
-
-The main dashboard provides an executive overview of business performance.
-
-#### Key KPIs
+### Key KPIs
 
 - Total Sales
 - Total Costs
@@ -87,60 +78,34 @@ The main dashboard provides an executive overview of business performance.
 - Profit Percentage
 - Month-over-Month (MoM) Sales Change
 
-#### Main Visualizations
+### Main Visualizations
 
-- Total Sales by Month
-- Shipment Analysis
-- Sales Representative Performance
+- Monthly sales and performance trends
+- Shipment analysis
+- Product performance
+- Salesperson performance
+- Sales, costs, boxes, and profit analysis
+- Profit percentage
+- Regional filtering and comparison
+
+### Dynamic Performance Table
+
+The performance table can be switched between **Product** and **Salesperson** views.
+
+This allows users to compare metrics such as:
+
 - Sales
 - Costs
 - Boxes
-- Profit
-- Profit Percentage
+- LBS %
+- Profit %
+- Performance indicators
 
-The dashboard also provides interactive product and regional navigation.
-
----
-
-### 2. Trend Analysis
-
-The report includes a dedicated trend analysis view for exploring business performance over time.
-
-This allows users to identify:
-
-- Increasing sales trends
-- Decreasing sales periods
-- Monthly fluctuations
-- Changes in profitability
-- Performance patterns over time
-
-Interactive filters and tooltips provide additional context when exploring the data.
-
----
-
-### 3. Interactive Analysis
-
-The dashboard includes interactive controls that allow users to analyze the business from different perspectives.
-
-Users can explore performance by:
-
-- Product
-- Region
-- Sales Representative
-- Time
-- Sales
-- Costs
-- Boxes
-- Profits
-- Shipments
-
-This enables stakeholders to move from a high-level overview into more detailed business analysis.
+Interactive filters also allow users to explore the dashboard by **product, region, and other business dimensions**.
 
 ---
 
 ## 📊 Key Metrics
-
-The dashboard tracks several important business performance indicators.
 
 | Metric | Description |
 |---|---|
@@ -156,40 +121,31 @@ The dashboard tracks several important business performance indicators.
 
 ## 🔍 Business Analysis
 
-The dashboard is designed to support analysis of several important business areas.
+The dashboard supports analysis across several important business areas.
 
 ### Sales Performance
 
-Sales can be analyzed over time to identify monthly trends and changes in business performance.
+Monthly sales trends help identify changes in sales performance and periods of growth or decline.
 
 ### Profitability
 
-Sales, costs, and profits can be compared to understand overall profitability and identify periods of stronger or weaker performance.
+Sales, costs, profits, and profit percentage can be analyzed to evaluate overall business profitability.
 
 ### Product Performance
 
-Users can filter the dashboard by chocolate product categories and compare their contribution to overall business performance.
+Products can be compared using sales, costs, boxes, profit percentage, and other performance indicators.
+
+### Salesperson Performance
+
+The dynamic table can be switched to the **Salesperson** view to compare individual sales representatives and their contribution to business performance.
 
 ### Regional Performance
 
-Regional filters allow users to compare performance across different geographic markets.
-
-### Sales Representative Performance
-
-The sales representative table provides a detailed comparison of individual representatives using metrics such as:
-
-- Sales
-- Costs
-- Boxes
-- LBS %
-- Profit %
-- Performance indicators
-
-This allows management to identify high-performing sales representatives and compare their contribution to the business.
+Regional filters allow users to compare business performance across different geographic markets.
 
 ### Shipment Analysis
 
-Shipment activity can be analyzed to understand the distribution of shipments across the business and identify changes in shipment volume.
+Shipment activity provides insight into shipment volume and changes in distribution activity.
 
 ---
 
@@ -202,9 +158,4 @@ chocolate-store-analysis/
 │
 ├── chocolate-store-analysis.pbix
 │
-├── dashboard-screenshot.png
-│
-└── screenshots/
-    ├── sales-dashboard.png
-    ├── trend-dashboard.png
-    └── ...
+└── dashboard-screenshot.png
