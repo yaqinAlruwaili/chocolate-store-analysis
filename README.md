@@ -1,121 +1,87 @@
 # 🍫 Chocolate Store Analysis
 
-An interactive business intelligence dashboard built with **Microsoft Power BI** to analyze the performance of a chocolate retail business across sales, costs, profits, shipments, products, regions, and sales representatives.
+An interactive **single-page Microsoft Power BI dashboard** designed to analyze the performance of a chocolate retail business across sales, costs, profits, shipments, products, regions, and sales representatives.
 
-The project demonstrates how business data can be transformed into an interactive analytical dashboard that helps stakeholders monitor performance, identify trends, compare results, and support data-driven decisions.
-
----
-
-## 📊 Project Overview
-
-The **Chocolate Store Analysis** project analyzes the performance of a fictional chocolate retail business through a single-page Power BI dashboard.
-
-The dashboard combines high-level KPIs with interactive visualizations for exploring sales, costs, profits, shipments, products, regions, and sales representatives.
-
-The dashboard focuses on questions such as:
-
-- How much revenue, cost, and profit has the business generated?
-- How are sales changing month by month?
-- Which products perform best?
-- Which sales representatives perform best?
-- How does performance differ across regions?
-- How many boxes have been sold and shipments completed?
-- How is profitability changing over time?
+The project transforms business data into an interactive analytical view that helps stakeholders **monitor KPIs, identify trends, compare performance, and support data-driven decisions**.
 
 ---
 
-## 🎯 Business Objectives
+## 📊 Dashboard
 
-The dashboard was designed to help business stakeholders:
-
-- Monitor overall sales performance.
-- Track costs and profitability.
-- Analyze monthly sales trends.
-- Compare product performance.
-- Evaluate sales representatives.
-- Compare regional performance.
-- Monitor shipment activity.
-- Identify strong and weak areas of the business.
-- Support data-driven decision making.
+![Chocolate Store Analysis Dashboard](Chocolate-store-analysis.png)
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🎯 Dashboard Overview
 
-### Microsoft Power BI
+The dashboard provides a single-page executive view of business performance, combining high-level KPIs with detailed product, salesperson, and shipment analysis.
 
-The project was developed using **Microsoft Power BI**.
+### Key KPIs
 
-Key features and techniques used include:
+- **Total Sales**
+- **Total Costs**
+- **Total Profits**
+- **Total Boxes**
+- **Total Shipments**
+- **Profit %**
+- **Month-over-Month (MoM) Sales Change**
+
+### Key Analysis
+
+- Monthly sales and performance trends
+- Product-level sales, costs, boxes, and profit analysis
+- **Dynamic Product / Salesperson performance table**
+- Shipment volume analysis
+- Regional performance comparison
+- Profitability analysis using profit and profit percentage
+
+The performance table can be switched between **Product** and **Salesperson** views, allowing users to compare metrics such as **Sales, Costs, Boxes, LBS %, Profit %, and performance indicators** from different perspectives.
+
+Interactive filters allow users to explore the dashboard by **product, region, and other business dimensions**.
+
+---
+
+## 🛠️ Tools & Techniques
+
+**Microsoft Power BI**
 
 - Data transformation
 - Data modeling
 - DAX measures
 - KPI cards
 - Interactive charts
-- Tables and matrices
-- Conditional formatting
+- Tables and conditional formatting
 - Slicers and filters
-- Drill-down analysis
-- Tooltips
+- Drill-down and tooltips
 - Dynamic visual analysis
 
 ---
 
-## 📈 Dashboard
+## 💡 Business Value
 
-![Chocolate Store Analysis Dashboard](dashboard-screenshot.png)
+The dashboard helps stakeholders:
 
-The dashboard provides a single-page executive overview of business performance while allowing users to explore different aspects of the business interactively.
-
-### Key KPIs
-
-- Total Sales
-- Total Costs
-- Total Boxes
-- Total Shipments
-- Total Profits
-- Profit Percentage
-- Month-over-Month (MoM) Sales Change
-
-### Main Visualizations
-
-- Monthly sales and performance trends
-- Shipment analysis
-- Product performance
-- Salesperson performance
-- Sales, costs, boxes, and profit analysis
-- Profit percentage
-- Regional filtering and comparison
-
-### Dynamic Performance Table
-
-The performance table can be switched between **Product** and **Salesperson** views.
-
-This allows users to compare metrics such as:
-
-- Sales
-- Costs
-- Boxes
-- LBS %
-- Profit %
-- Performance indicators
-
-Interactive filters also allow users to explore the dashboard by **product, region, and other business dimensions**.
+- Monitor overall business performance
+- Track sales, costs, and profitability
+- Identify monthly performance trends
+- Compare products and salespeople
+- Analyze regional performance
+- Monitor shipment activity
+- Identify strong and weak areas of the business
 
 ---
 
-## 📊 Key Metrics
+## 📈 Key Metrics
 
 | Metric | Description |
 |---|---|
-| Total Sales | Total revenue generated from sales |
-| Total Costs | Total business costs |
-| Total Boxes | Total number of chocolate boxes sold |
-| Total Shipments | Total number of shipments |
-| Total Profits | Total profit generated |
-| Profit % | Profit as a percentage of sales |
-| MoM % | Month-over-month change in sales |
+| **Total Sales** | Total revenue generated |
+| **Total Costs** | Total business costs |
+| **Total Profits** | Total profit generated |
+| **Total Boxes** | Number of boxes sold |
+| **Total Shipments** | Number of shipments |
+| **Profit %** | Profit as a percentage of sales |
+| **MoM %** | Month-over-month change in sales |
 
 ---
 
@@ -155,7 +121,5 @@ Shipment activity provides insight into shipment volume and changes in distribut
 chocolate-store-analysis/
 │
 ├── README.md
-│
 ├── chocolate-store-analysis.pbix
-│
 └── dashboard-screenshot.png
